@@ -10,5 +10,6 @@
 	],
 	"copyright": "Copyright © 2026, UserPointer",
 	"license": "MIT",
-	"name": "super-lesha"
+	"name": "super-lesha",
+	"sourceFiles": ["source/texture_assets.c"]
 }
